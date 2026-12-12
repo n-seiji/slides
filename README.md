@@ -48,7 +48,7 @@ mise run new my-talk "#ff6362"   # 色は省略可(デフォルト #ff6362)
 ```bash
 mise run serve             # 全体プレビュー (marp -s .)
 mise run check             # 全デッキがビルドできるか確認
-mise run html my-talk      # index.html 生成(コミット対象)
+mise run html my-talk      # index.html と OGP 画像(resources/ogp.png)を生成(コミット対象)
 mise run preview my-talk   # スライドを 1 枚ずつ PNG 出力(my-talk/.preview/)
 mise run pdf my-talk       # PDF 生成(コミットしない)
 mise run pptx my-talk      # pptx 生成(コミットしない)

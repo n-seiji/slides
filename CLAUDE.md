@@ -8,7 +8,7 @@ Marp 製スライドのリポジトリ。1 ディレクトリ = 1 発表デッ�
 |------|---------|
 | 新規デッキ作成 | `mise run new <name> "#xxxxxx"` |
 | 全デッキのビルド確認 | `mise run check` |
-| HTML 生成(コミット対象) | `mise run html <name>` |
+| HTML と OGP 画像の生成(コミット対象) | `mise run html <name>` → `index.html` と `<name>/resources/ogp.png` |
 | スライドを PNG に出力(視覚確認用) | `mise run preview <name>` → `<name>/.preview/slide.001.png ...` |
 | プレビューサーバ(人間用) | `mise run serve` |
 | Pages トップページ再生成 | `mise run index`(デッキの追加・改名・README 変更時) |
@@ -19,7 +19,7 @@ Marp 製スライドのリポジトリ。1 ディレクトリ = 1 発表デッ�
 1. ページパターンの見本 `format-samples/index.md` から必要なスライドをコピーして編集する
    (1 スライド = 1 パターン、冒頭コメントがパターン名。CSS クラスの詳細は `docs/format-catalog.md`)
 2. 編集したら `mise run preview <name>` で PNG を生成し、**Read ツールで画像を見て崩れを確認する**
-3. 問題なければ `mise run html <name>` で index.html を再生成してコミット
+3. 問題なければ `mise run html <name>` で index.html と OGP 画像(`resources/ogp.png`、表紙スライド)を再生成してコミット
 4. 新規デッキの場合は `README.md` のデッキ一覧に追記し、`mise run index` で
    GitHub Pages のトップページ(ルート `index.html`)を再生成してコミットする
 
@@ -30,7 +30,8 @@ Marp 製スライドのリポジトリ。1 ディレクトリ = 1 発表デッ�
 - 新フォーマットが必要なら、デッキ内 `<style scoped>` で済ませず、汎用性があるものは
   テーマに追加して `docs/format-catalog.md` と `format-samples/` も更新する
 - 画像は各デッキの `resources/` に置き、`resources/xxx.png` の相対パスで参照
-- `index.html` はコミット対象。PDF / pptx / `.preview/` はコミットしない(.gitignore 済み)
+- OGP(`og:url` / `og:image`)は `mise run html` が付ける。front-matter に `url:` / `image:` を書かない
+- `index.html` と `resources/ogp.png` はコミット対象。PDF / pptx / `.preview/` はコミットしない(.gitignore 済み)
 - スライド・ドキュメントは日本語
 - コミットメッセージは `<type>: <説明>`(feat / fix / refactor / docs / chore)
 

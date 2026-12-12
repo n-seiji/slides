@@ -1,3 +1,6 @@
+[env]
+SLIDES_BASE_URL = "https://n-seiji.github.io/slides"
+
 [tasks.new]
 description = "新規デッキ作成: mise run new <デッキ名> [primary色]"
 usage = '''
@@ -11,9 +14,12 @@ description = "全体プレビューサーバ (marp -s .)"
 run = "marp -s ."
 
 [tasks.html]
-description = "index.html 生成(コミット対象): mise run html <デッキ名>"
+description = "index.html と OGP 画像(resources/ogp.png)を生成(どちらもコミット対象): mise run html <デッキ名>"
 usage = 'arg "<deck>" help="デッキ名"'
-run = 'marp "$usage_deck/index.md" -o "$usage_deck/index.html"'
+run = '''
+marp "$usage_deck/index.md" --url "$SLIDES_BASE_URL/$usage_deck/" --og-image "$SLIDES_BASE_URL/$usage_deck/resources/ogp.png" -o "$usage_deck/index.html"
+marp "$usage_deck/index.md" --image png --allow-local-files -o "$usage_deck/resources/ogp.png"
+'''
 
 [tasks.pdf]
 description = "PDF 生成(コミットしない): mise run pdf <デッキ名>"
