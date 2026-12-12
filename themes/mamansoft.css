@@ -375,6 +375,8 @@ section.chapter-divider ol > li:has(s):before {
 section.slide-title {
   color: var(--color-dimmed-background);
   background-color: var(--color-primary);
+  /* gaia の背景グラデーション(marp-core 4.4 から不透明)を消さないと primary 色が隠れる */
+  background-image: none;
   display: grid;
   place-items: center;
   grid-template:
@@ -406,6 +408,7 @@ section.slide-title .date-and-event {
 section.slide-last {
   color: var(--color-dimmed-background);
   background-color: var(--color-primary);
+  background-image: none;
   display: grid;
   place-items: center;
   place-content: center;
