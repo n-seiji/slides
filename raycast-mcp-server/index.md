@@ -1,6 +1,8 @@
 ---
 theme: mamansoft
 title: Raycast MCP Server
+url: https://n-seiji.github.io/slides/raycast-mcp-server/
+image: https://n-seiji.github.io/slides/raycast-mcp-server/resources/ogp.png
 _class: lead
 paginate: true
 ---
