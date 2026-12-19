@@ -4,15 +4,7 @@ Marp 製スライドのリポジトリ。1 ディレクトリ = 1 発表デッ�
 
 ## コマンド
 
-| 目的 | コマンド |
-|------|---------|
-| 新規デッキ作成 | `mise run new <name> "#xxxxxx"` |
-| 全デッキのビルド確認 | `mise run check` |
-| HTML 生成(コミット対象) | `mise run html <name>` |
-| スライドを PNG に出力(視覚確認用) | `mise run preview <name>` → `<name>/.preview/slide.001.png ...` |
-| プレビューサーバ(人間用) | `mise run serve` |
-| Pages トップページ再生成 | `mise run index`(デッキの追加・改名・README 変更時) |
-| PDF / pptx | `mise run pdf <name>` / `mise run pptx <name>` |
+`mise tasks` を参照(新規デッキ作成・check・html・preview・index など)。
 
 ## スライド編集のワークフロー
 
@@ -20,7 +12,7 @@ Marp 製スライドのリポジトリ。1 ディレクトリ = 1 発表デッ�
    (1 スライド = 1 パターン、冒頭コメントがパターン名。CSS クラスの詳細は `docs/format-catalog.md`)
 2. 編集したら `mise run preview <name>` で PNG を生成し、**Read ツールで画像を見て崩れを確認する**
 3. 問題なければ `mise run html <name>` で index.html を再生成してコミット
-4. 新規デッキの場合は `README.md` のデッキ一覧に追記し、`mise run index` で
+4. 新規デッキの場合は `mise run index` で
    GitHub Pages のトップページ(ルート `index.html`)を再生成してコミットする
 
 ## 構成と規約
@@ -30,9 +22,7 @@ Marp 製スライドのリポジトリ。1 ディレクトリ = 1 発表デッ�
 - 新フォーマットが必要なら、デッキ内 `<style scoped>` で済ませず、汎用性があるものは
   テーマに追加して `docs/format-catalog.md` と `format-samples/` も更新する
 - 画像は各デッキの `resources/` に置き、`resources/xxx.png` の相対パスで参照
-- `index.html` はコミット対象。PDF / pptx / `.preview/` はコミットしない(.gitignore 済み)
 - スライド・ドキュメントは日本語
-- コミットメッセージは `<type>: <説明>`(feat / fix / refactor / docs / chore)
 
 ## Marp の落とし穴(必読)
 

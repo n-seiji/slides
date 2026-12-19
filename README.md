@@ -17,18 +17,6 @@ main ブランチのルートを GitHub Pages で配信。トップページは 
 
 `template/` と `index.html` がないディレクトリも `slides.json` の対象外になる。
 
-## デッキ一覧
-
-| デッキ | 公開スライド | タイトル | イベント / 日付 |
-|--------|-------------|---------|----------------|
-| [raycast-meet-up-1](raycast-meet-up-1/) | [GitHub Pages](https://n-seiji.github.io/slides/raycast-meet-up-1/) | Raycastを育てよう！ | Raycast Meetup Japan #1 / 2025/02/21 |
-| [ai-dev-day](ai-dev-day/) | [GitHub Pages](https://n-seiji.github.io/slides/ai-dev-day/) | MCPを利用するインターフェースとしてのRaycastのポテンシャル | AI dev day / 2025/06/01 |
-| [intro-novakey](intro-novakey/) | [GitHub Pages](https://n-seiji.github.io/slides/intro-novakey/) | novakey: 開発者募集 | novakey 紹介 / 2024/03/21 |
-| [fintech-first-7months](fintech-first-7months/) | [GitHub Pages](https://n-seiji.github.io/slides/fintech-first-7months/) | Fintech ｺﾜｸﾅｲﾖ | Welcome Fintech #6 / 2026/07/13 |
-| [go-fix-ai](go-fix-ai/) | [GitHub Pages](https://n-seiji.github.io/slides/go-fix-ai/) | AIに新しいGoを書かせる | Go Connect #16 / 2026/08/27 |
-| [raycast-mcp-server](raycast-mcp-server/) | [GitHub Pages](https://n-seiji.github.io/slides/raycast-mcp-server/) | Raycast MCP Server | Raycast Meetup Japan #3 / 2026/11/24 |
-| [format-samples](format-samples/) | [GitHub Pages](https://n-seiji.github.io/slides/format-samples/) | ページパターン見本集(コピペ用) | — |
-
 ## セットアップ
 
 タスクランナーは [mise](https://mise.jdx.dev/) を使う(要: `marp` CLI)。初回のみ:
